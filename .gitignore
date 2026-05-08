@@ -1,0 +1,20 @@
+# 忽略模型文件
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.bin
+
+# 忽略压缩包 (除非你确定要传)
+*.zip
+*.rar
+*.tar.gz
+
+# 忽略 IDE 配置
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+MNIST/
+run/
+data/
